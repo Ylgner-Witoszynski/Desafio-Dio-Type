@@ -209,7 +209,5 @@ Exclui um post específico do banco de dados.
 
 ### Autor
 
-Este projeto foi atualizado por [Seu GitHub](https://github.com/Ylgner-Witoszynski)
+Este projeto foi atualizado para fins de estudo por [Ylgner Witoszynski](https://github.com/Ylgner-Witoszynski)
 
-### Happy hacking!
-# Desafio-Dio-Type
