@@ -19,7 +19,7 @@ describe('/posts', () => {
       }
     ]
 
-    const response = await server.get('/posts')
+    const response = await server.get('/v1/posts')
     expect(response.status).toBe(200)
     expect(response.data).toMatchObject(expectedResponse)
   })
